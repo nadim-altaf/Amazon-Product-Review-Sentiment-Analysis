@@ -41,3 +41,7 @@ Run the demo on your computer, then type a review in the browser page that opens
     streamlit run app.py
 
 The app trains the model when it first starts, so it needs an internet connection and a short wait.
+
+## App screenshots
+![Positive review result](screenshots/app_positive.png)
+![Negative review result](screenshots/app_negative.png)
