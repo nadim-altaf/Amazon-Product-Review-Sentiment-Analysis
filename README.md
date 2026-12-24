@@ -33,3 +33,11 @@ The model only predicts positive or negative. Many reviews are of mobile apps, s
 
 ## Dataset
 [PyCaret datasets](https://github.com/pycaret/pycaret/tree/master/datasets)
+
+## Web app
+Run the demo on your computer, then type a review in the browser page that opens:
+
+    pip install -r requirements.txt
+    streamlit run app.py
+
+The app trains the model when it first starts, so it needs an internet connection and a short wait.
